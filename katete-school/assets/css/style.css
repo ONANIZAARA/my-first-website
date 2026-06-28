@@ -1,0 +1,360 @@
+/*=====================================
+KATETE COMMUNITY SECONDARY SCHOOL
+======================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f9fa;
+    color:#333;
+}
+
+/*======================
+TOP BAR
+=======================*/
+
+.top-bar{
+
+    background:#0056b3;
+
+    color:white;
+
+    padding:10px 0;
+
+}
+
+.top-bar .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.left-top span{
+
+    margin-right:20px;
+
+    font-size:14px;
+
+}
+
+.right-top a{
+
+    color:white;
+
+    margin-left:15px;
+
+    transition:.3s;
+
+}
+
+.right-top a:hover{
+
+    color:#28a745;
+
+}
+
+/*======================
+NAVBAR
+=======================*/
+
+.navbar{
+
+    background:#0066cc;
+
+    padding:15px 0;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.logo-circle{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#28a745;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:bold;
+
+    font-size:22px;
+
+    margin-right:15px;
+
+}
+
+.navbar-brand{
+
+    display:flex;
+
+    align-items:center;
+
+    color:white !important;
+
+}
+
+.school-name{
+
+    font-size:18px;
+
+    font-weight:700;
+
+    line-height:1.3;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:20px;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.nav-link:hover{
+
+    color:#90EE90 !important;
+
+}
+
+/*======================
+HERO SECTION
+=======================*/
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+    background:linear-gradient(135deg,#0056b3,#28a745);
+
+    padding:60px 20px;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+}
+
+.hero p{
+
+    margin-top:20px;
+
+    font-size:22px;
+
+    max-width:750px;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+}
+
+.hero-btn{
+
+    margin-top:40px;
+
+}
+
+.btn-school{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    background:white;
+
+    color:#0056b3;
+
+    font-weight:600;
+
+    margin:10px;
+
+    transition:.4s;
+
+}
+
+.btn-school:hover{
+
+    background:#28a745;
+
+    color:white;
+
+    transform:translateY(-5px);
+
+}
+
+/*======================
+SECTION TITLE
+=======================*/
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.section-title h2{
+
+    color:#0056b3;
+
+    font-weight:700;
+
+}
+
+.section-title p{
+
+    color:#777;
+
+}
+
+/*======================
+FOOTER
+=======================*/
+
+footer{
+
+    background:#003366;
+
+    color:white;
+
+    padding:50px 0;
+
+    text-align:center;
+
+}
+/*=========================
+FOOTER
+=========================*/
+
+.footer{
+    background:#002147;
+    color:#ffffff;
+    padding:60px 0 20px;
+}
+
+.footer h4{
+    color:#ffffff;
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+.footer p{
+    color:#d9d9d9;
+}
+
+.footer-links{
+    list-style:none;
+    padding:0;
+}
+
+.footer-links li{
+    margin-bottom:10px;
+}
+
+.footer-links a{
+    color:#d9d9d9;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+    color:#28a745;
+    padding-left:5px;
+}
+
+.social-icons a{
+    width:45px;
+    height:45px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    background:#0056b3;
+    color:#fff;
+    border-radius:50%;
+    margin-right:10px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    background:#28a745;
+    transform:translateY(-5px);
+}
+/*==========================
+HOME CARDS
+==========================*/
+
+.card{
+
+    transition:0.4s;
+
+    border-radius:15px;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+
+}
+
+.card i{
+
+    transition:0.4s;
+
+}
+
+.card:hover i{
+
+    transform:scale(1.2);
+
+}
